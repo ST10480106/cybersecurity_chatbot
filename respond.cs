@@ -412,36 +412,64 @@ namespace demo
             add_answers.Add("frustrated i understand you're frustrated. let's work through the issue step by step.");
             add_answers.Add("frustrated it's okay to feel frustrated when things aren't working. i'm here to help.");
             add_answers.Add("frustrated take a breath, we'll fix this together.");
+            add_answers.Add("frustrated i understand the situation can be stressful.");
+            add_answers.Add("frustrated don't worry, we'll solve the issue together.");
+            add_answers.Add("frustrated cybersecurity problems can happen to anyone.");
+            add_answers.Add("frustrated i'm here to guide you step by step.");
 
 
             add_answers.Add("confused that's okay, confusion is normal. i'll explain it clearly for you.");
             add_answers.Add("confused let me break it down step by step so it makes sense.");
             add_answers.Add("confused no worries, i'll help you understand it better.");
+            add_answers.Add("confused i'll try to explain the topic more simply.");
+            add_answers.Add("confused feel free to ask questions if something is unclear.");
+            add_answers.Add("confused cybersecurity can seem difficult at first.");
+            add_answers.Add("confused let's go through the information carefully together.");
 
 
             add_answers.Add("worried it's okay to feel worried. i'm here to help you stay safe online.");
             add_answers.Add("worried don't panic, most cybersecurity issues can be fixed quickly.");
             add_answers.Add("worried i understand your concern. let's make sure your information is safe.");
+            add_answers.Add("worried staying informed is the best way to stay safe online.");
+            add_answers.Add("worried most online threats can be prevented with caution.");
+            add_answers.Add("worried i'm here to help you protect your information.");
+            add_answers.Add("worried taking quick action can reduce cybersecurity risks.");
 
 
             add_answers.Add("happy that's great to hear! i'm glad things are going well.");
             add_answers.Add("happy awesome! positivity is always good.");
             add_answers.Add("happy i'm happy for you! let me know if you need anything.");
+            add_answers.Add("happy that's wonderful to hear!");
+            add_answers.Add("happy i'm glad you're enjoying the experience.");
+            add_answers.Add("happy positivity makes learning easier.");
+            add_answers.Add("happy keep staying safe and informed online!");
 
 
             add_answers.Add("sad i'm sorry you're feeling this way. i'm here for you.");
             add_answers.Add("sad that sounds tough, take things one step at a time.");
             add_answers.Add("sad i hope things improve soon. you can talk to me anytime.");
+            add_answers.Add("sad i hope things get better soon.");
+            add_answers.Add("sad remember that support is always available.");
+            add_answers.Add("sad take things one step at a time.");
+            add_answers.Add("sad i'm here whenever you need assistance.");
 
 
             add_answers.Add("angry i understand you're angry. let's try solve the issue together.");
             add_answers.Add("angry it's okay to feel angry, but i'll help you fix the problem.");
             add_answers.Add("angry take your time, i'm here to help you sort it out.");
+            add_answers.Add("angry let's focus on solving the issue calmly.");
+            add_answers.Add("angry cybersecurity problems can definitely be frustrating.");
+            add_answers.Add("angry i'll do my best to help you fix the problem.");
+            add_answers.Add("angry together we can work through the issue.");
 
 
             add_answers.Add("curious great, curiosity is the first step to staying safe online!");
             add_answers.Add("curious being curious about cybersecurity means you are already taking it seriously.");
             add_answers.Add("curious i love the curiosity — let's explore that topic together.");
+            add_answers.Add("curious learning about cybersecurity is a smart decision.");
+            add_answers.Add("curious asking questions helps improve your online safety.");
+            add_answers.Add("curious curiosity leads to better cybersecurity awareness.");
+            add_answers.Add("curious exploring cybersecurity topics can help protect you online.");
 
         }//end of method
 
