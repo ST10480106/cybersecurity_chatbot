@@ -375,21 +375,37 @@ namespace demo
             add_answers.Add("malicious chatbot malicious bots often create urgency to trick users.");
             add_answers.Add("malicious chatbot fake chatbots may ask for sensitive information.");
             add_answers.Add("malicious chatbot be cautious if a bot pressures you for personal data.");
+            add_answers.Add("malicious chatbot fake bots may pretend to offer customer support.");
+            add_answers.Add("malicious chatbot avoid sharing passwords with unknown chatbots.");
+            add_answers.Add("malicious chatbot some malicious bots try to collect private information.");
+            add_answers.Add("malicious chatbot always verify if a chatbot belongs to a trusted company.");
 
 
             add_answers.Add("vpn a vpn helps protect your privacy on public wi-fi.");
             add_answers.Add("vpn it encrypts your internet traffic for safety.");
             add_answers.Add("vpn it improves security when using public networks.");
+            add_answers.Add("vpn vpn services help hide your online activity from attackers.");
+            add_answers.Add("vpn using a vpn is useful when connected to public wi-fi.");
+            add_answers.Add("vpn a vpn adds privacy when browsing the internet.");
+            add_answers.Add("vpn secure vpn providers encrypt your internet connection.");
 
 
             add_answers.Add("scam scams often come through fake emails, calls or messages asking for personal info.");
             add_answers.Add("scam never give out banking details or passwords to anyone who contacts you unexpectedly.");
             add_answers.Add("scam if something feels too good to be true online, it probably is — always verify first.");
+            add_answers.Add("scam online scams often target users through social media and email.");
+            add_answers.Add("scam be careful of offers that sound unrealistic.");
+            add_answers.Add("scam scammers sometimes impersonate trusted organizations.");
+            add_answers.Add("scam always verify information before making online payments.");
 
 
             add_answers.Add("privacy protect your privacy by limiting the personal information you share online.");
             add_answers.Add("privacy review app permissions regularly and only grant access to what is truly necessary.");
             add_answers.Add("privacy use strong privacy settings on social media and avoid oversharing personal details.");
+            add_answers.Add("privacy protecting your privacy reduces the risk of identity theft.");
+            add_answers.Add("privacy avoid sharing sensitive information publicly online.");
+            add_answers.Add("privacy regularly update your privacy settings on social platforms.");
+            add_answers.Add("privacy strong privacy habits improve online safety.");
 
 
             //sentiment detection
