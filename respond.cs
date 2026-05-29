@@ -303,41 +303,73 @@ namespace demo
             add_answers.Add("greeting i'm doing well, thanks for asking! how are you doing today ?");
             add_answers.Add("greeting i'm great today, thanks for asking! how can i help you today ?");
             add_answers.Add("greeting doing good! hope you are also doing well today ?");
+            add_answers.Add("greeting hello! i'm ready to help you stay safe online.");
+            add_answers.Add("greeting hi there! feel free to ask me about cybersecurity.");
+            add_answers.Add("greeting welcome! let's learn how to protect yourself online.");
+            add_answers.Add("greeting nice to see you today! how can i assist you?");
 
 
             add_answers.Add("purpose my purpose is to educate you on how to stay safe online and guide your cybersecurity questions.");
             add_answers.Add("purpose i help users understand online safety and digital protection.");
             add_answers.Add("purpose i assist with cybersecurity awareness and safety guidance.");
+            add_answers.Add("purpose i help users understand cybersecurity risks and prevention methods.");
+            add_answers.Add("purpose my goal is to spread awareness about online threats.");
+            add_answers.Add("purpose i provide guidance about staying secure on the internet.");
+            add_answers.Add("purpose i answer cybersecurity-related questions and safety concerns.");
 
 
             add_answers.Add("cybersecurity cybersecurity is about protecting systems and networks from digital threats.");
             add_answers.Add("cybersecurity it involves protecting devices and online accounts from attacks.");
             add_answers.Add("cybersecurity it focuses on securing digital information and systems.");
+            add_answers.Add("cybersecurity cybersecurity helps protect personal and business information online.");
+            add_answers.Add("cybersecurity it reduces the risk of hacking and data theft.");
+            add_answers.Add("cybersecurity cybersecurity includes tools and practices for digital safety.");
+            add_answers.Add("cybersecurity online protection is important in today's digital world.");
 
 
             add_answers.Add("phishing phishing is a scam where attackers pretend to be trusted sources to steal information.");
             add_answers.Add("phishing it uses fake messages or websites to trick users into revealing sensitive data.");
             add_answers.Add("phishing attackers use deception to make users believe they are legitimate.");
+            add_answers.Add("phishing phishing emails often contain fake links or urgent warnings.");
+            add_answers.Add("phishing never click suspicious links from unknown senders.");
+            add_answers.Add("phishing scammers may pretend to be banks or trusted companies.");
+            add_answers.Add("phishing always verify emails before sharing personal information.");
 
 
             add_answers.Add("firewall a firewall controls network traffic based on security rules.");
             add_answers.Add("firewall it helps block unwanted access to your device or network.");
             add_answers.Add("firewall it acts as a protective barrier between trusted and untrusted networks.");
+            add_answers.Add("firewall firewalls help monitor incoming and outgoing traffic.");
+            add_answers.Add("firewall they improve the security of computers and networks.");
+            add_answers.Add("firewall enabling a firewall adds another layer of protection.");
+            add_answers.Add("firewall businesses use firewalls to defend against cyber attacks.");
 
 
             add_answers.Add("password a password is used to secure access to your accounts or devices.");
             add_answers.Add("password it should be strong, long and not easy to guess.");
             add_answers.Add("password avoid using personal details when creating one.");
+            add_answers.Add("password use unique passwords for different accounts.");
+            add_answers.Add("password avoid sharing your passwords with other people.");
+            add_answers.Add("password a strong password should contain letters, numbers and symbols.");
+            add_answers.Add("password changing passwords regularly improves account security.");
 
 
             add_answers.Add("hacked account immediately secure your account and log out of all devices.");
             add_answers.Add("hacked account contact support if your account has been compromised.");
             add_answers.Add("hacked account enable extra security like two-factor authentication.");
+            add_answers.Add("hacked account change your password immediately after noticing suspicious activity.");
+            add_answers.Add("hacked account review recent login activity on your account.");
+            add_answers.Add("hacked account use two-factor authentication to secure your accounts.");
+            add_answers.Add("hacked account avoid reusing passwords after an account breach.");
 
 
             add_answers.Add("fraud contact your bank immediately if fraud is detected.");
             add_answers.Add("fraud report suspicious financial activity to the authorities.");
             add_answers.Add("fraud monitor your accounts for unusual activity.");
+            add_answers.Add("fraud online fraud can happen through fake websites and messages.");
+            add_answers.Add("fraud never send money to unverified people online.");
+            add_answers.Add("fraud scammers often pressure victims to act quickly.");
+            add_answers.Add("fraud report suspicious transactions as soon as possible.");
 
 
             add_answers.Add("malicious chatbot malicious bots often create urgency to trick users.");
