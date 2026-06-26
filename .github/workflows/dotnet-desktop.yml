@@ -1,0 +1,72 @@
+# ---------------------------------------------------------------
+# GitHub Actions CI Workflow — Cybersecurity Awareness Chatbot
+# WPF .NET Core Desktop Application
+#
+# This workflow triggers on every push or pull request to master.
+# It checks out the code, sets up .NET, restores NuGet packages,
+# and builds the solution in both Debug and Release configurations.
+#
+# NO signing certificate or WAP packaging project is required.
+# ---------------------------------------------------------------
+
+name: .NET Core Desktop
+
+on:
+  push:
+    branches: [ master ]          # runs on every push to master
+  pull_request:
+    branches: [ master ]          # runs on every pull request targeting master
+
+jobs:
+  build:
+
+    # Build both Debug and Release so both configs are verified
+    strategy:
+      matrix:
+        configuration: [Debug, Release]
+
+    # WPF requires a Windows runner — do not change this
+    runs-on: windows-latest
+
+    env:
+      # Update this to match your actual .sln filename exactly
+      Solution_Name: demo.sln
+
+    steps:
+
+      # 1. Check out the full repository
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # 2. Install .NET — uses .NET 8 LTS (works for WPF .NET Core projects)
+      #    If your project targets .NET 6, change 8.0.x to 6.0.x
+      - name: Install .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      # 3. Add MSBuild to the PATH (required to build WPF .csproj files)
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      # 4. Restore NuGet packages for the solution
+      - name: Restore NuGet packages
+        run: msbuild $env:Solution_Name /t:Restore /p:Configuration=$env:Configuration
+        env:
+          Configuration: ${{ matrix.configuration }}
+
+      # 5. Build the solution
+      - name: Build solution
+        run: msbuild $env:Solution_Name /p:Configuration=$env:Configuration /p:Platform="Any CPU"
+        env:
+          Configuration: ${{ matrix.configuration }}
+
+      # 6. Upload the build output as a downloadable artifact
+      #    The binary ends up in demo\bin\<Configuration>\
+      - name: Upload build output
+        uses: actions/upload-artifact@v4
+        with:
+          name: cybersecurity-chatbot-${{ matrix.configuration }}
+          path: demo\bin\${{ matrix.configuration }}\
