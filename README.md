@@ -59,3 +59,48 @@ Future Improvements:
 
 Author:
 Developed as a cybersecurity awareness educational project using C# and WPF.
+
+
+# Cybersecurity Awareness Chatbot
+
+A C# WPF desktop application that teaches cybersecurity through an interactive chatbot, quizzes, and task management.
+
+## Features
+
+* Interactive cybersecurity chatbot
+* Sentiment detection and context-aware conversations
+* 15-question cybersecurity quiz
+* Task manager with SQL LocalDB
+* Voice greeting and typing animation
+* ML.NET-powered intent recognition
+
+## Topics
+
+* Phishing
+* Password Safety
+* VPN
+* Privacy
+* Fraud & Scams
+* Firewalls
+* Hacked Accounts
+
+## Tech Stack
+
+* C# / .NET Framework 4.7.2
+* WPF (XAML)
+* ML.NET
+* SQL Server LocalDB
+* Newtonsoft.Json
+
+## Getting Started
+
+1. Open `cybersecurity_chatbot.sln` in Visual Studio.
+2. Restore NuGet packages.
+3. Build and run the project (`F5`).
+
+> The database table is created automatically on first launch.
+
+## Author
+
+Educational cybersecurity awareness project built with C# and WPF.
+
