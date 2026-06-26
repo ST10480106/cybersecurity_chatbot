@@ -17,22 +17,12 @@ namespace demo
         ArrayList reply = new ArrayList();
         ArrayList ignore = new ArrayList();
 
-
-
-
-
         // Training data class
         public class TrainingData
         {
             public string Question { get; set; }
             public string Answer { get; set; }
         }
-
-
-
-
-
-
 
         // Prediction result class
         public class AnswerPrediction
